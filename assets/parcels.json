@@ -1,0 +1,74 @@
+[
+  {
+    "id": "KLS-2026-0001",
+    "destinataire": "Awa Sossou",
+    "ville": "Cotonou",
+    "statut": "en_transit",
+    "poids_kg": 2.4,
+    "cree_le": "2026-07-18T09:12:00Z",
+    "maj_le": "2026-07-21T14:05:00Z",
+    "evenements": [
+      {
+        "date": "2026-07-18T09:12:00Z",
+        "libelle": "Colis enregistré",
+        "lieu": "Cotonou"
+      },
+      {
+        "date": "2026-07-19T07:40:00Z",
+        "libelle": "Départ du centre de tri",
+        "lieu": "Cotonou"
+      },
+      {
+        "date": "2026-07-21T14:05:00Z",
+        "libelle": "En cours d'acheminement",
+        "lieu": "Porto-Novo"
+      }
+    ]
+  },
+  {
+    "id": "KLS-2026-0002",
+    "destinataire": "Jean Kouassi",
+    "ville": "Porto-Novo",
+    "statut": "livre",
+    "poids_kg": 1.8,
+    "cree_le": "2026-07-17T08:20:00Z",
+    "maj_le": "2026-07-20T16:30:00Z",
+    "evenements": [
+      {
+        "date": "2026-07-17T08:20:00Z",
+        "libelle": "Colis enregistré",
+        "lieu": "Cotonou"
+      },
+      {
+        "date": "2026-07-19T11:00:00Z",
+        "libelle": "En cours de livraison",
+        "lieu": "Porto-Novo"
+      },
+      {
+        "date": "2026-07-20T16:30:00Z",
+        "libelle": "Colis livré",
+        "lieu": "Porto-Novo"
+      }
+    ]
+  },
+  {
+    "id": "KLS-2026-0003",
+    "destinataire": "Fatou Diallo",
+    "ville": "Parakou",
+    "statut": "incident",
+    "cree_le": "2026-07-15T09:45:00Z",
+    "maj_le": "2026-07-19T10:15:00Z",
+    "evenements": [
+      {
+        "date": "2026-07-15T09:45:00Z",
+        "libelle": "Colis enregistré",
+        "lieu": "Cotonou"
+      },
+      {
+        "date": "2026-07-18T12:00:00Z",
+        "libelle": "Retard logistique",
+        "lieu": "Bohicon"
+      }
+    ]
+  }
+]
